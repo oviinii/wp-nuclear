@@ -116,8 +116,15 @@ Fluxo: formulario de conexão → **Escanear Site** → log ao vivo → relatór
 wp_nuclear.py     CLI (scan / clean / salts / db / monitor)
 wpn_web.py        interface web local (stdlib http.server, zero deps)
 signatures.json   assinaturas (extensível sem tocar no código)
+tests/            testes (stdlib unittest)
 reports/          saída dos scans      (fora do git)
 wpn_backups/      backups pre-limpeza  (fora do git)
+```
+
+## 🧪 Testes
+
+```bash
+python3 -m unittest discover -s tests -v
 ```
 
 ---
